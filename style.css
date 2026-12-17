@@ -1,0 +1,16 @@
+:root{--bg:#F3EEE4;--card:#FBF8F2;--line:#D9D1C3;--ink:#1E1B17;--soft:#6B645A;--accent:#7A2E2A}
+@media (prefers-color-scheme:dark){:root{--bg:#191612;--card:#231F1A;--line:#3A342C;--ink:#EDE6D8;--soft:#A89E90;--accent:#D48A7E}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3","Segoe UI",Roboto,system-ui,sans-serif}
+main,header,footer{max-width:700px;margin:0 auto;padding:0 22px}
+header{padding-top:28px;display:flex;align-items:center;gap:12px}
+header a{color:var(--ink);text-decoration:none;font:500 24px "EB Garamond",Georgia,serif}
+header svg{width:34px;height:35px;flex:none}
+h1,h2{font-family:"EB Garamond",Georgia,serif;font-weight:500;line-height:1.2}
+h1{font-size:38px;margin:44px 0 14px}h2{font-size:25px;margin:36px 0 8px}
+p,ul{margin:0 0 14px}ul{padding-left:22px}li{margin-bottom:8px}
+a{color:var(--accent)}.soft{color:var(--soft)}
+.note{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:20px 0}
+.note p:last-child{margin:0}
+footer{margin-top:48px;padding-top:18px;padding-bottom:40px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}
+footer a{margin-right:18px}
